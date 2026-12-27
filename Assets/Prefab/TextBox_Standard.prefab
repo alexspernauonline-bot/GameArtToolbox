@@ -26,13 +26,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 974753179432945600}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6745485762032325784}
-  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4380274496745125377
 MonoBehaviour:
@@ -62,6 +62,7 @@ MonoBehaviour:
   Priority: 0
   IsClickable: 1
   clickableOnce: 0
+  blockDuringInteractionEffects: 1
   wrapper: {fileID: 4380274496745125377}
 --- !u!61 &1860749757096278543
 BoxCollider2D:
@@ -71,11 +72,32 @@ BoxCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 974753179432945600}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
   m_Offset: {x: -0.03931427, y: -0.9132872}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -86,7 +108,6 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  serializedVersion: 2
   m_Size: {x: 2.4232216, y: 1.131097}
   m_EdgeRadius: 0
 --- !u!1 &2201933658273823471
@@ -112,6 +133,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2201933658273823471}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 3.52, y: -1.08, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -121,13 +143,13 @@ Transform:
   - {fileID: 6744795106885629267}
   - {fileID: 1667157001741317664}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &894701500240208884
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 3
     m_TransformParent: {fileID: 6745485762032325784}
     m_Modifications:
     - target: {fileID: 1660566940094398001, guid: c81b6973fced04215a86c6e44a1c1c31, type: 3}
@@ -178,7 +200,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Button_Continue
       objectReference: {fileID: 0}
+    - target: {fileID: 6846368191384504369, guid: c81b6973fced04215a86c6e44a1c1c31, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c81b6973fced04215a86c6e44a1c1c31, type: 3}
 --- !u!4 &1972887331833044421 stripped
 Transform:
@@ -190,8 +219,53 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 3
     m_TransformParent: {fileID: 6745485762032325784}
     m_Modifications:
+    - target: {fileID: 288990309559902840, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 12.157
+      objectReference: {fileID: 0}
+    - target: {fileID: 288990309559902840, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 7.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 288990309559902840, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -6.851
+      objectReference: {fileID: 0}
+    - target: {fileID: 288990309559902840, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 1.566
+      objectReference: {fileID: 0}
+    - target: {fileID: 381046825104425217, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_fontSize
+      value: 3.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 381046825104425217, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 3.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 381046825104425217, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 381046825104425217, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 381046825104425217, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
+    - target: {fileID: 1237931660796354353, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.2988718
+      objectReference: {fileID: 0}
+    - target: {fileID: 1237931660796354353, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.21889247
+      objectReference: {fileID: 0}
     - target: {fileID: 4734919390760521593, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
       propertyPath: m_Name
       value: Visual_Textbox
@@ -240,7 +314,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8204058230603931515, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1806214484808933280, guid: e111ad896815a7e43a1e2bbf5cd7b9f7, type: 3}
+    - target: {fileID: 8204058230603931515, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
+      propertyPath: m_DrawMode
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 38f8d9c243155449a83b2b3fa6145ebc, type: 3}
 --- !u!4 &6744795106885629267 stripped
 Transform:
